@@ -21,7 +21,7 @@ Each booking has an `id`, `event_id`, `attendee_id`, `tickets_booked`, `total_pr
 ## Files / [Queries](queries.sql)
 - `queries.sql` — Contains all four required PostgreSQL queries labeled `-- Query 1` through `-- Query 4`.
 
-## Some questions and answer about Relational Database
+## Some questions and answer about relational database
 **[See videos](queries.sql)**
 - Primary keys
 - Foreign keys.
